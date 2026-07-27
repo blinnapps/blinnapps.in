@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — En-Vahan by BlinnApps</title>
+  <link rel="icon" href="icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@700;800&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --blue: #185FA5; --blue-dark: #0C447C; --blue-light: #E6F1FB;
+      --text: #111827; --muted: #6B7280; --border: #E5E7EB;
+      --bg: #F9FAFB; --white: #FFFFFF;
+    }
+    body { font-family: 'Inter', sans-serif; color: var(--text); background: var(--white); line-height: 1.7; }
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(255,255,255,0.92); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 0 24px; display: flex; align-items: center;
+      justify-content: space-between; height: 60px;
+    }
+    .nav-brand {
+      display: flex; align-items: center; gap: 10px;
+      font-family: 'Sora', sans-serif; font-size: 18px; font-weight: 800;
+      color: var(--blue-dark); text-decoration: none;
+    }
+    .nav-brand img { width: 32px; height: 32px; border-radius: 8px; }
+    .back-link { font-size: 14px; color: var(--blue); text-decoration: none; font-weight: 500; }
+    .back-link:hover { text-decoration: underline; }
+
+    .page-header {
+      background: var(--blue); padding: 48px 24px; text-align: center;
+    }
+    .page-header h1 {
+      font-family: 'Sora', sans-serif; font-size: 32px;
+      font-weight: 800; color: var(--white); margin-bottom: 8px;
+    }
+    .page-header p { font-size: 14px; color: rgba(255,255,255,0.75); }
+
+    .content {
+      max-width: 720px; margin: 0 auto;
+      padding: 56px 24px 80px;
+    }
+    .content h2 {
+      font-family: 'Sora', sans-serif; font-size: 20px;
+      font-weight: 700; margin: 40px 0 12px; color: var(--text);
+    }
+    .content h2:first-child { margin-top: 0; }
+    .content p { font-size: 15px; color: #374151; margin-bottom: 14px; line-height: 1.75; }
+    .content ul { padding-left: 20px; margin-bottom: 14px; }
+    .content ul li { font-size: 15px; color: #374151; margin-bottom: 8px; line-height: 1.7; }
+    .content a { color: var(--blue); }
+
+    .info-box {
+      background: var(--blue-light); border-left: 4px solid var(--blue);
+      border-radius: 0 10px 10px 0; padding: 16px 20px; margin: 24px 0;
+    }
+    .info-box p { margin: 0; font-size: 14px; color: var(--blue-dark); }
+
+    footer {
+      border-top: 1px solid var(--border); padding: 24px;
+      text-align: center; font-size: 13px; color: var(--muted);
+    }
+    footer a { color: var(--blue); text-decoration: none; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-brand" href="/">
+      <img src="icon.png" alt="En-Vahan logo" />
+      En-Vahan
+    </a>
+    <a class="back-link" href="/">← Back to home</a>
+  </nav>
+
+  <div class="page-header">
+    <h1>Privacy Policy</h1>
+    <p>Last updated: June 2026</p>
+  </div>
+
+  <div class="content">
+
+    <div class="info-box">
+      <p>En-Vahan is built by BlinnApps. We take your privacy seriously. This policy explains exactly what data we collect, why we collect it, and how it is stored and protected.</p>
+    </div>
+
+    <h2>1. Who we are</h2>
+    <p>En-Vahan is a mobile application developed and maintained by <strong>BlinnApps</strong>, an independent app studio based in India. You can contact us at <a href="mailto:blinnapps@gmail.com">blinnapps@gmail.com</a>.</p>
+
+    <h2>2. What data we collect</h2>
+    <p>We collect only the data necessary to provide the app's core features:</p>
+    <ul>
+      <li><strong>Google account information</strong> — your name and email address, collected when you sign in with Google. This is used solely to identify your account and personalise your experience.</li>
+      <li><strong>Vehicle information</strong> — make, model, year, registration number, fuel type, and odometer readings that you enter manually.</li>
+      <li><strong>Service records</strong> — service types, dates, costs, workshop names, and notes that you log for each vehicle.</li>
+      <li><strong>Documents</strong> — document types, expiry dates, and reminder preferences that you set. Photos of documents (insurance, PUC, etc.) are stored locally on your device only and are not uploaded to our servers.</li>
+      <li><strong>Profile information</strong> — driving licence details you optionally enter in the Profile screen.</li>
+    </ul>
+
+    <h2>3. What data we do NOT collect</h2>
+    <ul>
+      <li>We do not collect your location or GPS data.</li>
+      <li>We do not collect payment information of any kind.</li>
+      <li>We do not use advertising SDKs or share data with advertisers.</li>
+      <li>We do not sell your data to any third party.</li>
+      <li>We do not track your behaviour across other apps or websites.</li>
+    </ul>
+
+    <h2>4. How we store your data</h2>
+    <p>Your data is stored securely using <strong>Google Firebase Firestore</strong>, a cloud database service provided by Google LLC. Each user's data is strictly isolated — only you can access your own data, enforced by Firebase Security Rules. Google's infrastructure is ISO 27001, SOC 1, SOC 2, and SOC 3 certified.</p>
+    <p>Document photos you upload are stored locally on your device only and are not transferred to our servers or any cloud storage.</p>
+
+    <h2>5. How we use your data</h2>
+    <p>We use your data exclusively to:</p>
+    <ul>
+      <li>Display your vehicles, service history, and documents within the app</li>
+      <li>Show expiry warnings for documents where you have enabled reminders</li>
+      <li>Personalise your in-app experience (e.g., displaying your name)</li>
+    </ul>
+    <p>We do not use your data for marketing, profiling, or any purpose beyond operating the app's features.</p>
+
+    <h2>6. Third-party services</h2>
+    <p>En-Vahan uses the following third-party services, each governed by their own privacy policies:</p>
+    <ul>
+      <li><strong>Google Sign-In</strong> — for authentication. <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a></li>
+      <li><strong>Firebase Firestore</strong> — for data storage. <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy</a></li>
+    </ul>
+
+    <h2>7. Data retention</h2>
+    <p>Your data is retained as long as your account is active. If you delete a vehicle or document within the app, it is permanently removed from our database. If you wish to delete all your data, contact us at <a href="mailto:blinnapps@gmail.com">blinnapps@gmail.com</a> and we will delete your account and all associated data within 7 business days.</p>
+
+    <h2>8. Children's privacy</h2>
+    <p>En-Vahan is not directed at children under the age of 13. We do not knowingly collect personal information from children. If you believe a child has provided us with personal information, please contact us and we will delete it promptly.</p>
+
+    <h2>9. Your rights</h2>
+    <p>You have the right to:</p>
+    <ul>
+      <li>Access the data we hold about you</li>
+      <li>Request correction of inaccurate data</li>
+      <li>Request deletion of your data</li>
+      <li>Withdraw consent at any time by signing out and requesting account deletion</li>
+    </ul>
+    <p>To exercise any of these rights, contact us at <a href="mailto:blinnapps@gmail.com">blinnapps@gmail.com</a>.</p>
+
+    <h2>10. Changes to this policy</h2>
+    <p>We may update this Privacy Policy from time to time. When we do, we will update the "Last updated" date at the top of this page. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+
+    <h2>11. Contact us</h2>
+    <p>If you have any questions or concerns about this Privacy Policy or how we handle your data, please contact:</p>
+    <p><strong>BlinnApps</strong><br />
+    Email: <a href="mailto:blinnapps@gmail.com">blinnapps@gmail.com</a><br />
+    Website: <a href="https://blinn.in">blinn.in</a></p>
+
+  </div>
+
+  <footer>
+    <p>© 2026 BlinnApps · <a href="/">En-Vahan</a> · <a href="mailto:blinnapps@gmail.com">blinnapps@gmail.com</a></p>
+  </footer>
+
+</body>
+</html>
